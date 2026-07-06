@@ -1,0 +1,61 @@
+body{
+    background-color: beige;
+}
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color:rgb(92, 64, 51);}
+    nav{
+        font-size: 30px;
+        margin-right: 30px;
+        text-decoration: none;
+    }
+    a{
+        color:black;
+        text-decoration: none;
+        padding-right: 20px;
+    }
+
+    
+    #about{
+        text-align: center;
+        text-decoration: dashed;
+
+
+    }
+    #h{
+        position: relative;
+        bottom: 2px;
+    }
+    
+    section{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;}
+    #photo img{
+        width: 400px;
+        height: 500px;
+        padding-right: 200px;
+       
+    }
+    #hi{
+        height: 50px;
+        width: 200px;
+        background-color: rgb(92, 64, 51);
+    }
+    #intern{
+        height: 50px;
+        width: 340px;
+        background-color:rgb(92, 64, 51);
+    }
+    .copy{
+    font-size: 20px;
+    background-color: rgb(92,64,51);
+    text-align: center;
+    margin-bottom: 20px;
+    position:relative;
+        top:178px;
+   
+   
+   }

@@ -1,0 +1,75 @@
+BODY{
+    background-color: beige;
+}
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color:rgb(92, 64, 51);
+}
+
+nav{
+    text-decoration: rgb(255, 255, 255);
+     font: rgb(0, 0, 0);
+    font-size: 30px;
+    margin-right: 30px;
+    
+}
+a{color: black;
+text-decoration: none;
+padding-right: 20px;
+}
+section{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  
+    
+
+}
+.text{
+    padding-top: 80px;
+}
+.photo {
+    height: 300px;
+    width: 300px;
+    align-items: center;
+  border-radius: 50%;
+ border: 5px solid #5c4033;
+ margin-right: 300px;
+
+ 
+
+    }
+    #hi{
+        font-size: 55px;
+     font-fmily: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin-left:600px;
+     
+    }
+    #name{
+        font-size: 50px;
+        color: rgb(92,64,51);
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        margin-left: 600px;
+
+    }
+    #web{
+        font-size: 35px;
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        margin-left: 600px;
+    }
+    #welcome{
+        font-size: 25px;
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        margin-left: 600px;
+    }
+   .copy{
+    font-size: 20px;
+    background-color: rgb(92,64,51);
+    text-align: center;
+    margin-top: 3px;
+   
+   }
+
+   
